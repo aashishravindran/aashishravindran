@@ -24,8 +24,6 @@
 
 **Amazon Web Services — Software Development Engineer II** · July 2022–Present
 
-Previously **Software Development Engineer I** · March 2020–June 2022
-
 * Built a scalable DynamoDB-backed Service Quotas data plane, reducing service-team onboarding time by **80%**.
 * Delivered asynchronous quota utilization reporting APIs with analysis in **under 2 seconds for 99% of accounts**.
 * Reduced quota approval times from **days to minutes** and accelerated infrastructure deployments by **85%**.
