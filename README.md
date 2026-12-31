@@ -1,7 +1,7 @@
 # Hi, I'm Aashish 👋
 
 ### 👨‍💻 SDE II @ Amazon Web Services
-*Impact-focused Software Engineer with 7+ years of experience building scalable backend systems and cloud infrastructure.*
+*Software engineer building distributed systems and production agentic AI on AWS, with a focus on multi-agent orchestration, permission-aware retrieval, observability, and agent reliability.*
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -14,14 +14,42 @@
 ---
 
 ### 🚀 What I'm Building
-* **At AWS:** I focus on automating infrastructure and optimizing deployment velocity. I recently developed the team's first **Model Context Protocol (MCP) server** for CloudWatch to streamline log analysis.
-* **In the Lab:** Deep-diving into **Generative AI** and building **RAG-integrated** backend solutions to solve real-world dev bottlenecks.
-  * [Sentinel](https://github.com/aashishravindran/Sentinel) *(currently building)* — Compliance-as-Code for AI. Security middleware that enforces per-user access control on RAG pipelines so your LLM only ever sees what it's allowed to know.
-  * [ProductionRAG](https://github.com/aashishravindran/ProductionRAG) — A production-ready RAG app that turns a resume into an interactive chat interface, featuring hybrid BM25 + vector search, cross-encoder reranking, and RRF fusion.
-  * [agentic-fitness-app](https://github.com/aashishravindran/agentic-fitness-app) — Agentic Fitness App demonstrating RAG and AI Agents for Nutrition and Workouts
-  * [AiAgents](https://github.com/aashishravindran/AiAgents) — AI Agents using Strands/MCP
-  * [SuperSetUI](https://github.com/aashishravindran/SuperSetUI) — Front End for the fitness app
-* **Efficiency:** Reduced quota approval times from days to minutes and accelerated infra deployments by 85%.
+
+* **[AgentBreakpoint](https://github.com/aashishravindran/agent-breakpoint)** — An open-source fault-injection tool for AI agents. Injects failures into models, tools, saved state, and agent steps, then checks actual outcomes to expose silent failures. Produces a tolerance matrix, highlights gaps in test coverage, and supports replay and CI gates. Works with LangGraph, OpenAI Agents SDK, Strands, Pydantic AI, Claude Agent SDK, and plain Python.
+* **[Sentinel](https://github.com/aashishravindran/Sentinel)** — Permission-aware retrieval for AI agents. Uses verified user identity and live permissions to filter documents before retrieval. One policy engine powers an MCP server and Amazon Bedrock AgentCore Gateway interceptors, with pluggable authorization and knowledge connectors.
+
+---
+
+### 💼 Experience & Impact
+
+**Amazon Web Services — Software Development Engineer II** · July 2022–Present
+
+Previously **Software Development Engineer I** · March 2020–June 2022
+
+* Built a scalable DynamoDB-backed Service Quotas data plane, reducing service-team onboarding time by **80%**.
+* Delivered asynchronous quota utilization reporting APIs with analysis in **under 2 seconds for 99% of accounts**.
+* Reduced quota approval times from **days to minutes** and accelerated infrastructure deployments by **85%**.
+* Delivered **Partial Approvals for AWS Service Quotas**, enabling customers to receive a partial quota grant rather than wait **three days** for any grant, reducing support cases by **25%**.
+* Architected the team's first **Amazon Bedrock agents with RAG**, designing **supervisor/sub-agent workflows with Kiro** and a shared Knowledge Base that achieved **80% accuracy in automated responses**.
+* Designed, built, and deployed **AWS-hosted MCP infrastructure on Amazon Bedrock AgentCore**, reducing conflicts between local MCP servers by **80%**, improving latency, and enabling concurrent users with isolated execution and native tracing.
+* Built the first **Service Quotas MCP server** for agentic log analysis with **CloudWatch**, reducing **mean time to ticket triage by 70%** by providing comprehensive query results and knowledge-base data.
+* Developed quota automation with **Lambda and SNS**, reducing AWS Support cases by **30%**, and mentored **three interns**, all of whom received return offers.
+
+**Accenture Solutions — Application Development Analyst** · May 2016–July 2018
+
+* Built analytics dashboards and responsive web interfaces that helped stakeholders view and act on key metrics across desktop, mobile, and tablet.
+
+### 🧠 Agentic AI & Backend Skills
+
+* **Agent systems:** Multi-agent coordination, supervisor/worker orchestration, tool integration, stateful workflows, memory and context management, and human-in-the-loop approval flows.
+* **Frameworks & interfaces:** LangGraph, OpenAI Agents SDK, Amazon Bedrock AgentCore, and Model Context Protocol (MCP).
+* **Retrieval & safety:** RAG, hybrid search, reranking, ChromaDB, permission-aware retrieval, Bedrock Guardrails, and IAM.
+* **Serving & observability:** FastAPI, SSE and WebSocket streaming, structured agent outputs, SQLite checkpointing and caching, and CloudWatch.
+
+### 🎓 Education
+
+* **Stony Brook University** — M.S. in Computer Engineering, 2018–2019
+* **Kumaraguru College of Technology** — B.E. in Electrical and Electronics Engineering, 2012–2016
 
 ---
 
